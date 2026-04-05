@@ -1,0 +1,329 @@
+body {
+    margin: 0;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    background-color: #0b0b0b;
+    color: #e8e8e8;
+    line-height: 1.6;
+}
+
+header {
+    padding: 60px 20px;
+    text-align: center;
+    border-bottom: 1px solid #222;
+}
+
+.logo {
+    font-size: 2.5em;
+    font-weight: 200;
+    letter-spacing: 3px;
+    color: #fff;
+}
+
+nav {
+    text-align: center;
+    padding: 15px;
+    border-bottom: 1px solid #222;
+}
+
+nav a {
+    color: #e8e8e8;
+    margin: 0 20px;
+    text-decoration: none;
+    font-size: 1.1em;
+    font-weight: 300;
+}
+
+nav a:hover {
+    color: #ffffff;
+}
+
+section {
+    width: 90%;
+    max-width: 900px;
+    margin: 60px auto;
+}
+
+h2 {
+    font-weight: 300;
+    font-size: 2em;
+    border-left: 4px solid #ffffff;
+    padding-left: 12px;
+    margin-bottom: 20px;
+}
+
+.box {
+    background-color: #141414;
+    padding: 25px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    border: 1px solid #1f1f1f;
+}
+
+audio {
+    width: 100%;
+    margin-top: 10px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+}
+
+.gallery img {
+    width: 100%;
+    border-radius: 8px;
+    border: 1px solid #222;
+}
+
+.social-icons a {
+    margin: 0 10px;
+    font-size: 1.5em;
+    color: #fff;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    background-color: #0f0f0f;
+    border: 1px solid #333;
+    color: #fff;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+button {
+    padding: 12px 20px;
+    background-color: #ffffff;
+    color: #000;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #dcdcdc;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #777;
+    border-top: 1px solid #222;
+    margin-top: 60px;
+}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <title>Inicio - Ingeniero de Sonido</title>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">SOUNDLAB</div>
+    <p>Ingeniero de Sonido • Mezcla • Mastering • Producción</p>
+</header>
+
+<nav>
+    <a href="index.html">Inicio</a>
+    <a href="servicios.html">Servicios</a>
+    <a href="portafolio.html">Portafolio</a>
+    <a href="contacto.html">Contacto</a>
+</nav>
+
+<section>
+    <h2>Bienvenido</h2>
+    <div class="box">
+        <p>Bienvenido a mi estudio. Soy un ingeniero de sonido especializado en mezcla, mastering, grabación y producción musical. Mi objetivo es ofrecer un sonido profesional, limpio y competitivo.</p>
+    </div>
+</section>
+
+<footer>
+    © 2026 - SOUNDLAB
+</footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <title>Servicios</title>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">SOUNDLAB</div>
+</header>
+
+<nav>
+    <a href="index.html">Inicio</a>
+    <a href="servicios.html">Servicios</a>
+    <a href="portafolio.html">Portafolio</a>
+    <a href="contacto.html">Contacto</a>
+</nav>
+
+<section>
+    <h2>Servicios</h2>
+
+    <div class="box">
+        <h3>Mastering</h3>
+        <p>40€ por tema</p>
+    </div>
+
+    <div class="box">
+        <h3>Mezcla</h3>
+        <p>120€ por tema</p>
+    </div>
+
+    <div class="box">
+        <h3>Grabación</h3>
+        <p>25€/hora</p>
+    </div>
+
+    <div class="box">
+        <h3>Producción Musical</h3>
+        <p>Desde 200€</p>
+    </div>
+</section>
+
+<footer>
+    © 2026 - SOUNDLAB
+</footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <title>Portafolio</title>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">SOUNDLAB</div>
+</header>
+
+<nav>
+    <a href="index.html">Inicio</a>
+    <a href="servicios.html">Servicios</a>
+    <a href="portafolio.html">Portafolio</a>
+    <a href="contacto.html">Contacto</a>
+</nav>
+
+<section>
+    <h2>Playlist</h2>
+
+    <div class="box">
+        <p><strong>Mezcla 1</strong></p>
+        <audio controls>
+            <source src="audio/mezcla1.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <div class="box">
+        <p><strong>Mastering 1</strong></p>
+        <audio controls>
+            <source src="audio/master1.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <div class="box">
+        <p><strong>Producción 1</strong></p>
+        <audio controls>
+            <source src="audio/produccion1.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+</section>
+
+<section>
+    <h2>Galería</h2>
+
+    <div class="gallery">
+        <img src="img/estudio1.jpg">
+        <img src="img/estudio2.jpg">
+        <img src="img/equipo1.jpg">
+        <img src="img/equipo2.jpg">
+    </div>
+</section>
+
+<footer>
+    © 2026 - SOUNDLAB
+</footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <title>Contacto</title>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">SOUNDLAB</div>
+</header>
+
+<nav>
+    <a href="index.html">Inicio</a>
+    <a href="servicios.html">Servicios</a>
+    <a href="portafolio.html">Portafolio</a>
+    <a href="contacto.html">Contacto</a>
+</nav>
+
+<section>
+    <h2>Contacto</h2>
+
+    <div class="box">
+        <form action="https://formspree.io/f/mwkagjgo" method="POST">
+            <input type="text" name="nombre" placeholder="Tu nombre" required>
+            <input type="email" name="email" placeholder="Tu email" required>
+            <textarea name="mensaje" rows="5" placeholder="Tu mensaje" required></textarea>
+            <button type="submit">Enviar mensaje</button>
+        </form>
+    </div>
+
+    <div class="social-icons">
+        <a href="#">📸</a>
+        <a href="#">🎵</a>
+        <a href="#">▶️</a>
+        <a href="#">🎧</a>
+    </div>
+</section>
+
+<footer>
+    © 2026 - SOUNDLAB
+</footer>
+
+</body>
+</html>
+<svg width="260" height="60" viewBox="0 0 260 60" xmlns="http://www.w3.org/2000/svg">
+  <!-- Fondo -->
+  <rect width="260" height="60" fill="#0b0b0b"/>
+
+  <!-- Onda de audio -->
+  <polyline points="20,40 30,20 40,35 50,15 60,30 70,22 80,40"
+            fill="none" stroke="#ffffff" stroke-width="2" />
+
+  <!-- Texto SOUNDLAB -->
+  <text x="100" y="38"
+        font-family="Helvetica, Arial, sans-serif"
+        font-size="22"
+        fill="#ffffff"
+        letter-spacing="4">
+    SOUNDLAB
+  </text>
+</svg>
+<img src="logo.svg" alt="SOUNDLAB Logo">
